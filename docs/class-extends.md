@@ -421,7 +421,7 @@ let b = new B();
 
 上面代码中，`super.x`赋值为`3`，这时等同于对`this.x`赋值为`3`。而当读取`super.x`的时候，读的是`A.prototype.x`，所以返回`undefined`。
 
-如果`super`作为对象，用在静态方法之中，这时`super`将指向父类，而不是父类的原型对象。
+**如果`super`作为对象，用在静态方法之中，这时`super`将指向父类，而不是父类的原型对象。**
 
 ```javascript
 class Parent {
